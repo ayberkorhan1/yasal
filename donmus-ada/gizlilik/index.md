@@ -5,7 +5,7 @@ title: Donmuş Ada Gizlilik Politikası
 
 # Donmuş Ada Gizlilik Politikası / Privacy Policy
 
-Yürürlük tarihi / Effective date: 2 Aralık 2026 / 2 December 2026
+Yürürlük tarihi / Effective date: 25 Aralık 2026 / 25 December 2026
 
 ---
 
@@ -15,10 +15,14 @@ Yürürlük tarihi / Effective date: 2 Aralık 2026 / 2 December 2026
 Donmuş Ada ("oyun") bir iOS hayatta kalma oyunudur. Bu metin, oyunun hangi verilere eriştiğini ve bunları nasıl kullandığını açıklar. Geliştirici: **Ayberk Orhan**. İletişim: **ayberkorhan1@gmail.com**.
 
 ### 2. Hesap yok, kişisel veri talebi yok
-Oyun hesap, e-posta, telefon, konum, rehber, fotoğraf veya mikrofon gibi kişisel bilgi **istemez**. Oyuna yazdığın karakter adı yalnızca cihazında saklanır, bize gönderilmez.
+Oyun hesap, e-posta, telefon, konum, rehber, fotoğraf veya mikrofon gibi kişisel bilgi **istemez**. Oyuna yazdığın karakter adı cihazında ve açıksa kendi iCloud yedeğinde saklanır, bize gönderilmez.
 
-### 3. Cihazında saklanan veriler
-Oyun ilerlemesi (kaynaklar, günler, ayarlar, karakter adı, satın alma durumu önbelleği) yalnızca cihazındaki uygulama deposunda tutulur. Oyunu silersen bu veriler de silinir. Bu veriler sunucularımıza gönderilmez. Biz herhangi bir sunucu işletmiyoruz.
+### 3. Cihazında ve iCloud'unda saklanan veriler
+Oyun ilerlemesi (kaynaklar, günler, karakter adı), ayarlar ve satın alma durumu önbelleği cihazındaki uygulama deposunda tutulur. Oyunu silersen cihazdaki bu veriler de silinir.
+
+**iCloud yedeği (1.1 sürümünden itibaren):** Cihazında iCloud açıksa oyun ilerlemesi ve karakter adı, Apple'ın iCloud hizmetiyle senin kendi iCloud hesabına yedeklenir; böylece oyunu yeniden kurduğunda köyünü geri yükleyebilirsin. En çok son 3 köy tutulur. Bu yedeği biz göremeyiz. Yedek, oyunu silince silinmez; Ayarlar > Gelişmiş > "Oyunu sıfırla" o anki köyün yedeğini de siler. iOS Ayarları'ndan oyunun iCloud erişimini kapatabilirsin.
+
+Bu veriler bize gönderilmez; herhangi bir sunucu işletmiyoruz.
 
 ### 4. Reklamlar (Google AdMob)
 Oyun iki tür reklam gösterir. Reklamlar Google AdMob (Google Mobile Ads SDK) tarafından sunulur:
@@ -45,7 +49,7 @@ Oyun, kendi analiz veya izleme aracını **kullanmaz**. Yukarıda anılan reklam
 Oyun 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan veri toplamaz. Reklam ve satın alma ebeveyn denetimi gerektirebilir.
 
 ### 8. Hakların
-Bölgene bağlı olarak (ör. KVKK, GDPR) verilerine erişme, silme, itiraz etme ve rızanı geri çekme haklarına sahip olabilirsin. Oyun verilerini kendisi cihazında tuttuğu için bunları oyunu silerek ya da Ayarlar'daki "Oyunu sıfırla" ile silebilirsin. Reklam verileriyle ilgili talepler için Google'ın araçlarını veya **ayberkorhan1@gmail.com** adresini kullanabilirsin.
+Bölgene bağlı olarak (ör. KVKK, GDPR) verilerine erişme, silme, itiraz etme ve rızanı geri çekme haklarına sahip olabilirsin. Oyun verilerini Ayarlar'daki "Oyunu sıfırla" ile silebilirsin; bu, o köyün iCloud yedeğini de siler. Yalnız oyunu silmek cihazdaki verileri siler, iCloud yedeğini silmez. Reklam verileriyle ilgili talepler için Google'ın araçlarını veya **ayberkorhan1@gmail.com** adresini kullanabilirsin.
 
 ### 9. Değişiklikler
 Bu metin güncellenebilir. Güncel sürüm bu adreste yayınlanır; yürürlük tarihi değişir.
@@ -61,10 +65,14 @@ Sorular, destek talepleri ve oyunu nasıl daha iyi yapabileceğimize dair öneri
 Donmuş Ada (the "game") is an iOS survival game. This policy explains what data the game accesses and how it is used. Developer: **Ayberk Orhan**. Contact: **ayberkorhan1@gmail.com**.
 
 ### 2. No account, no personal data requested
-The game does **not** ask for accounts, email, phone number, location, contacts, photos or microphone. The character name you enter is stored only on your device and is not sent to us.
+The game does **not** ask for accounts, email, phone number, location, contacts, photos or microphone. The character name you enter is stored on your device and, if enabled, in your own iCloud backup; it is not sent to us.
 
-### 3. Data stored on your device
-Game progress (resources, days, settings, character name, a cached purchase state) is kept only in the app's storage on your device. Deleting the game deletes this data. It is not sent to any server of ours; we do not operate a server.
+### 3. Data stored on your device and in your iCloud
+Game progress (resources, days, character name), settings and a cached purchase state are kept in the app's storage on your device. Deleting the game deletes this data from the device.
+
+**iCloud backup (from version 1.1):** if iCloud is on, your game progress and character name are backed up to your own iCloud account through Apple's iCloud service, so you can restore your village after reinstalling. At most the 3 most recent villages are kept. We cannot see this backup. Deleting the game does not delete it; Settings > Advanced > "Reset game" also deletes the current village's backup. You can turn off the game's iCloud access in iOS Settings.
+
+This data is not sent to us; we do not operate a server.
 
 ### 4. Ads (Google AdMob)
 The game shows two kinds of ads, served by Google AdMob (Google Mobile Ads SDK):
@@ -91,7 +99,7 @@ The game does **not** use its own analytics or tracking tools. Apart from the ad
 The game is not directed to children under 13 and does not knowingly collect data from them. Ads and purchases may require parental supervision.
 
 ### 8. Your rights
-Depending on your region (for example GDPR, KVKK), you may have the right to access, delete, object to processing and withdraw consent. Because the game keeps its data on your device, you can delete it by uninstalling the game or using "Reset game" in Settings. For ad-related data requests, use Google's tools or contact **ayberkorhan1@gmail.com**.
+Depending on your region (for example GDPR, KVKK), you may have the right to access, delete, object to processing and withdraw consent. You can delete your game data with "Reset game" in Settings, which also deletes that village's iCloud backup. Uninstalling the game alone deletes the data on the device but not the iCloud backup. For ad-related data requests, use Google's tools or contact **ayberkorhan1@gmail.com**.
 
 ### 9. Changes
 This policy may be updated. The current version is published at this address and the effective date will change.
